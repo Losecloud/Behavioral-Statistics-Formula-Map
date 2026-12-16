@@ -1,7 +1,7 @@
 {
   "format": "behavioral-stats-canvas-topology",
   "version": 1,
-  "savedAt": "2026-10-27T12:45:52.391Z",
+  "savedAt": "2026-12-16T23:51:43.393Z",
   "canvas": {
     "nodes": [
       {
@@ -66,7 +66,7 @@
       },
       {
         "id": "sample_var",
-        "name": "样本方差与标准差 ⭐️",
+        "name": "样本方差与样本标准差 ⭐️",
         "x": 460,
         "y": 580,
         "width": 290,
@@ -317,8 +317,8 @@
       {
         "id": "anova_concept",
         "name": "ANOVA 缘起与 Alpha 膨胀",
-        "x": 2540,
-        "y": 880,
+        "x": 2200,
+        "y": 944,
         "width": 290,
         "height": 165,
         "cluster": "anova_branch",
@@ -328,7 +328,7 @@
         "id": "anova_symbols",
         "name": "ANOVA 三大符号定义 (N, G, T)",
         "x": 2200,
-        "y": 1075,
+        "y": 1139,
         "width": 290,
         "height": 185,
         "cluster": "anova_branch",
@@ -338,7 +338,7 @@
         "id": "anova_ss_partition",
         "name": "总平方和分解 (SS Partition)",
         "x": 2540,
-        "y": 1075,
+        "y": 944,
         "width": 290,
         "height": 190,
         "cluster": "anova_branch",
@@ -348,7 +348,7 @@
         "id": "anova_df",
         "name": "ANOVA 自由度分解",
         "x": 2540,
-        "y": 1295,
+        "y": 1164,
         "width": 290,
         "height": 170,
         "cluster": "anova_branch",
@@ -358,7 +358,7 @@
         "id": "anova_ms",
         "name": "均方 (Mean Squares, MS)",
         "x": 2880,
-        "y": 880,
+        "y": 944,
         "width": 290,
         "height": 180,
         "cluster": "anova_branch",
@@ -368,7 +368,7 @@
         "id": "f_ratio",
         "name": "单因素 ANOVA F 比值（独立测量设计）",
         "x": 2880,
-        "y": 1090,
+        "y": 1154,
         "width": 290,
         "height": 180,
         "cluster": "anova_branch",
@@ -378,7 +378,7 @@
         "id": "post_hoc_tukey",
         "name": "事后检验 (Tukey HSD 与 Scheffé)",
         "x": 2880,
-        "y": 1300,
+        "y": 1364,
         "width": 290,
         "height": 170,
         "cluster": "anova_branch",
@@ -388,7 +388,7 @@
         "id": "anova_eta2",
         "name": "ANOVA 效应大小 (η² 与 偏η²)",
         "x": 3220,
-        "y": 1105,
+        "y": 1169,
         "width": 290,
         "height": 175,
         "cluster": "anova_branch",
@@ -398,7 +398,7 @@
         "id": "anova_repeated",
         "name": "重复测量 ANOVA · 二阶段分解（重复测量设计）",
         "x": 3220,
-        "y": 880,
+        "y": 944,
         "width": 290,
         "height": 195,
         "cluster": "anova_branch",
@@ -408,7 +408,17 @@
         "id": "anova_twoway",
         "name": "双因素 ANOVA 与交互作用",
         "x": 3220,
-        "y": 1310,
+        "y": 1374,
+        "width": 290,
+        "height": 195,
+        "cluster": "anova_branch",
+        "chapter": "13 重复测量和双因素方差分析"
+      },
+      {
+        "id": "anova_twoway_df",
+        "name": "双因素自由度公式",
+        "x": 3560,
+        "y": 884,
         "width": 290,
         "height": 195,
         "cluster": "anova_branch",
@@ -416,9 +426,9 @@
       },
       {
         "id": "anova_twoway_ss",
-        "name": "双因素主效应与交互 SS / df",
+        "name": "双因素主效应与交互 SS",
         "x": 3560,
-        "y": 1075,
+        "y": 1139,
         "width": 290,
         "height": 200,
         "cluster": "anova_branch",
@@ -450,7 +460,7 @@
         "x": 4660,
         "y": 240,
         "width": 290,
-        "height": 185,
+        "height": 230,
         "cluster": "relation_chi",
         "chapter": "商业数据分析 02 相关"
       },
@@ -460,7 +470,17 @@
         "x": 4310,
         "y": 445,
         "width": 290,
-        "height": 180,
+        "height": 190,
+        "cluster": "relation_chi",
+        "chapter": "14 相关"
+      },
+      {
+        "id": "rho_sr",
+        "name": "总体相关 ρ 与标准误 s_r",
+        "x": 4660,
+        "y": 495,
+        "width": 290,
+        "height": 230,
         "cluster": "relation_chi",
         "chapter": "14 相关"
       },
@@ -468,9 +488,29 @@
         "id": "regression_line",
         "name": "线性回归方程",
         "x": 4310,
-        "y": 670,
+        "y": 665,
         "width": 290,
         "height": 195,
+        "cluster": "relation_chi",
+        "chapter": "14 相关"
+      },
+      {
+        "id": "regression_variation",
+        "name": "回归变异分解 (SS回归 / SS残差)",
+        "x": 4310,
+        "y": 890,
+        "width": 290,
+        "height": 205,
+        "cluster": "relation_chi",
+        "chapter": "14 相关"
+      },
+      {
+        "id": "regression_standardized",
+        "name": "回归的标准化形式 (β = r)",
+        "x": 4660,
+        "y": 1405,
+        "width": 290,
+        "height": 205,
         "cluster": "relation_chi",
         "chapter": "14 相关"
       },
@@ -480,15 +520,15 @@
         "x": 5010,
         "y": 655,
         "width": 290,
-        "height": 180,
+        "height": 185,
         "cluster": "relation_chi",
         "chapter": "15 卡方检验"
       },
       {
         "id": "partial_correlation",
         "name": "偏相关（控制第三变量）",
-        "x": 4310,
-        "y": 900,
+        "x": 4660,
+        "y": 970,
         "width": 290,
         "height": 190,
         "cluster": "relation_chi",
@@ -498,7 +538,7 @@
         "id": "spearman_rank",
         "name": "斯皮尔曼等级相关 (r_s)",
         "x": 4660,
-        "y": 900,
+        "y": 1185,
         "width": 290,
         "height": 195,
         "cluster": "relation_chi",
@@ -508,9 +548,9 @@
         "id": "r_significance",
         "name": "相关系数的显著性检验 (r → t)",
         "x": 4660,
-        "y": 445,
+        "y": 755,
         "width": 290,
-        "height": 180,
+        "height": 190,
         "cluster": "relation_chi",
         "chapter": "14 相关"
       },
@@ -528,19 +568,19 @@
         "id": "chi_effect_size",
         "name": "卡方效应量 (φ 与 Cramér's V)",
         "x": 5010,
-        "y": 900,
+        "y": 865,
         "width": 290,
-        "height": 185,
+        "height": 190,
         "cluster": "relation_chi",
         "chapter": "15 卡方检验"
       },
       {
         "id": "se_est_regression",
         "name": "回归估计标准误 (S_est)",
-        "x": 4660,
-        "y": 670,
+        "x": 4310,
+        "y": 1120,
         "width": 290,
-        "height": 185,
+        "height": 195,
         "cluster": "relation_chi",
         "chapter": "14 相关"
       },
@@ -548,7 +588,7 @@
         "id": "f_twoway",
         "name": "双因素 F 检验 (A / B / A×B)",
         "x": 3560,
-        "y": 1300,
+        "y": 1364,
         "width": 290,
         "height": 195,
         "cluster": "anova_branch",
@@ -583,46 +623,6 @@
         "height": 195,
         "cluster": "foundation",
         "chapter": "商业数据分析 03 数据可视化"
-      },
-      {
-        "id": "euclidean_distance",
-        "name": "欧氏距离（聚类 / kNN 的相似度）",
-        "x": 930,
-        "y": 820,
-        "width": 290,
-        "height": 190,
-        "cluster": "data_mining",
-        "chapter": "商业数据分析 06 数据挖掘"
-      },
-      {
-        "id": "logistic_regression",
-        "name": "逻辑回归（Sigmoid 概率分类）",
-        "x": 930,
-        "y": 1040,
-        "width": 290,
-        "height": 195,
-        "cluster": "data_mining",
-        "chapter": "商业数据分析 06 数据挖掘"
-      },
-      {
-        "id": "classification_accuracy",
-        "name": "分类准确度 / 预测准确度",
-        "x": 1260,
-        "y": 1040,
-        "width": 290,
-        "height": 190,
-        "cluster": "data_mining",
-        "chapter": "商业数据分析 06 数据挖掘"
-      },
-      {
-        "id": "association_rules",
-        "name": "关联规则：支持度与置信度",
-        "x": 1260,
-        "y": 820,
-        "width": 290,
-        "height": 195,
-        "cluster": "data_mining",
-        "chapter": "商业数据分析 06 数据挖掘"
       }
     ],
     "edges": [
@@ -994,6 +994,14 @@
         "label": "提供 $N$、$G$、$T$"
       },
       {
+        "id": "e74",
+        "source": "anova_twoway_df",
+        "target": "anova_twoway_ss",
+        "label": "提供三种效应的 $df$",
+        "sourceAnchor": "bottom",
+        "targetAnchor": "top"
+      },
+      {
         "id": "e60",
         "source": "pearson_r",
         "target": "partial_correlation",
@@ -1034,9 +1042,9 @@
       },
       {
         "id": "e66",
-        "source": "pearson_r",
+        "source": "rho_sr",
         "target": "r_significance",
-        "label": "换算为 $t$ 检验"
+        "label": "t = r / s_r"
       },
       {
         "id": "e67",
@@ -1052,9 +1060,27 @@
       },
       {
         "id": "e69",
-        "source": "regression_line",
+        "source": "regression_variation",
         "target": "se_est_regression",
-        "label": "残差按 $n-2$ 平均"
+        "label": "残差按 $n-2$ 平均后开方"
+      },
+      {
+        "id": "e81",
+        "source": "pearson_r",
+        "target": "rho_sr",
+        "label": "估计 $\\rho$ 与标准误"
+      },
+      {
+        "id": "e82",
+        "source": "regression_line",
+        "target": "regression_variation",
+        "label": "$r^2$ 分解总变异"
+      },
+      {
+        "id": "e83",
+        "source": "regression_line",
+        "target": "regression_standardized",
+        "label": "z 分数标准化"
       },
       {
         "id": "e70",
@@ -1081,18 +1107,6 @@
         "label": "$1.5 \\times IQR$ 围栏",
         "sourceAnchor": "bottom",
         "targetAnchor": "top"
-      },
-      {
-        "id": "e76",
-        "source": "euclidean_distance",
-        "target": "classification_accuracy",
-        "label": "最近邻距离"
-      },
-      {
-        "id": "e77",
-        "source": "logistic_regression",
-        "target": "classification_accuracy",
-        "label": "概率阈值 0.5"
       },
       {
         "id": "e78",
@@ -1167,7 +1181,7 @@
       ]
     },
     "anova_twoway_ss": {
-      "activeId": "tbafb2wt",
+      "activeId": "9qd8jxej",
       "images": [
         {
           "id": "9qd8jxej",
@@ -1197,6 +1211,27 @@
           "kind": "file",
           "tone": "light",
           "file": "images/central_tendency__tliq3wir__fig3-11.png"
+        }
+      ]
+    },
+    "chi_effect_size": {
+      "activeId": "9jwttug5",
+      "images": [
+        {
+          "id": "9jwttug5",
+          "name": "fig15-2.png",
+          "path": "fig15-2.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/chi_effect_size__9jwttug5__fig15-2.png"
+        },
+        {
+          "id": "k6zw9tny",
+          "name": "15-V.png",
+          "path": "15-V.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/chi_effect_size__k6zw9tny__15-V.png"
         }
       ]
     },
@@ -1457,7 +1492,7 @@
       ]
     },
     "t_independent": {
-      "activeId": "fer5qmvi",
+      "activeId": "qe42b982",
       "images": [
         {
           "id": "qe42b982",
