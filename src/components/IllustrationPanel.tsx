@@ -127,14 +127,68 @@ const migrateLegacy = async () => {
 
 const ready = migrateLegacy();
 
+// —— 在线插图：读取 Ctrl+S / 「导出插图」写出的 data/canvas-topology.json，
+// 让 GitHub Pages 等在线环境也能直接看到每张卡片已附的插图
+const REMOTE_TOPOLOGY = 'data/canvas-topology.json';
+
+interface RemoteImage {
+  id?: string;
+  name?: string;
+  path?: string;
+  kind?: string;
+  tone?: 'light' | 'dark' | null;
+  file?: string;
+  src?: string;
+}
+
+const remoteReady: Promise<Map<string, StoredEntry>> = (async () => {
+  const map = new Map<string, StoredEntry>();
+  try {
+    const response = await fetch(REMOTE_TOPOLOGY, { cache: 'no-cache' });
+    if (!response.ok) return map;
+    const payload = (await response.json()) as {
+      illustrations?: Record<string, { activeId?: string | null; images?: RemoteImage[] }>;
+    };
+    const illustrations = payload?.illustrations;
+    if (!illustrations || typeof illustrations !== 'object') return map;
+    Object.entries(illustrations).forEach(([nodeId, entry]) => {
+      const images = (Array.isArray(entry?.images) ? entry.images : [])
+        .map(raw => {
+          const src = raw?.file ? `data/${String(raw.file).replace(/^\.?\//, '')}` : raw?.src;
+          if (!src) return null;
+          return {
+            id: String(raw.id || uid()),
+            name: raw.name || 'image',
+            path: raw.path || src,
+            src,
+            kind: raw.kind === 'link' ? 'link' : 'file',
+            tone: raw.tone ?? undefined,
+          } as IllustrationItem;
+        })
+        .filter((item): item is IllustrationItem => Boolean(item));
+      if (!images.length) return;
+      const activeId = images.some(item => item.id === entry?.activeId)
+        ? (entry?.activeId as string)
+        : images[0].id;
+      map.set(nodeId, { images, activeId });
+    });
+  } catch {
+    // file:// 打开或离线时静默跳过，仍以浏览器本地缓存的插图为准
+  }
+  return map;
+})();
+
 const loadIllustrations = async (nodeId: string): Promise<StoredEntry> => {
   await ready;
   try {
     const entry = await idbGet(nodeId);
-    return normalize(entry);
+    // 本地已有记录时以本地为准（包含用户主动清空的情况）
+    if (entry) return normalize(entry);
   } catch {
-    return { images: [], activeId: null };
+    // 读取失败则继续尝试线上插图
   }
+  const remote = (await remoteReady).get(nodeId);
+  return remote ? { ...remote, images: [...remote.images] } : { images: [], activeId: null };
 };
 
 const saveIllustrations = async (nodeId: string, entry: StoredEntry) => {
@@ -165,11 +219,13 @@ const coverFailures = new Set<string>();
 export const fetchIllustrationCovers = async (): Promise<Record<string, IllustrationCover>> => {
   await ready;
   const covers: Record<string, IllustrationCover> = {};
+  const localNodes = new Set<string>();
   try {
     const keys = await idbKeys();
     for (const key of keys) {
       const entry = await idbGet(key);
       if (!entry) continue;
+      localNodes.add(key);
       if (entry.cover?.src) {
         covers[key] = entry.cover;
         continue;
@@ -191,6 +247,19 @@ export const fetchIllustrationCovers = async (): Promise<Record<string, Illustra
     }
   } catch {
     // 读取失败时返回空封面集合
+  }
+  // 本地无记录的卡片（如首次访问线上站点）使用 canvas-topology.json 里的插图生成角标
+  const remoteMap = await remoteReady;
+  for (const [nodeId, entry] of remoteMap) {
+    if (localNodes.has(nodeId) || covers[nodeId]) continue;
+    const first = entry.images[0];
+    if (!first || coverFailures.has(first.src)) continue;
+    const thumb = await makeCoverThumb(first.src);
+    if (!thumb) {
+      coverFailures.add(first.src);
+      continue;
+    }
+    covers[nodeId] = { src: thumb.src, tone: first.tone ?? thumb.tone };
   }
   return covers;
 };

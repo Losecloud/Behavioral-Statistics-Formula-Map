@@ -199,6 +199,7 @@ export default function App() {
         onToggleEditMode={handleToggleEditMode}
         reciteMode={reciteMode}
         onToggleReciteMode={() => setReciteMode(prev => !prev)}
+        onExportIllustrations={() => void handleSaveTopology()}
       />
 
       {/* Main Workspace Area */}

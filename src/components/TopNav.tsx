@@ -1,5 +1,5 @@
 import React from 'react';
-import { GitBranch, BookOpen, Table, FileText, Sun, Moon, GraduationCap, Pencil, Save, Eye, EyeOff } from 'lucide-react';
+import { GitBranch, BookOpen, Table, FileText, Sun, Moon, GraduationCap, Pencil, Save, Eye, EyeOff, Download } from 'lucide-react';
 
 interface TopNavProps {
   currentView: 'canvas' | 'appendix' | 'table' | 'practice';
@@ -11,6 +11,7 @@ interface TopNavProps {
   onToggleEditMode: () => void;
   reciteMode: boolean;
   onToggleReciteMode: () => void;
+  onExportIllustrations: () => void;
 }
 
 export const TopNav: React.FC<TopNavProps> = ({
@@ -23,6 +24,7 @@ export const TopNav: React.FC<TopNavProps> = ({
   onToggleEditMode,
   reciteMode,
   onToggleReciteMode,
+  onExportIllustrations,
 }) => {
   const isDark = theme === 'dark';
 
@@ -174,6 +176,20 @@ export const TopNav: React.FC<TopNavProps> = ({
             <span>{isEditMode ? '保存' : '编辑'}</span>
           </button>
         )}
+
+        {/* 一键导出：把全部卡片插图写入 data/images 并更新 canvas-topology.json（Ctrl+S 同效） */}
+        <button
+          onClick={onExportIllustrations}
+          title="一键导出全部卡片插图到 data/images 并更新 canvas-topology.json，上传后线上也能查看"
+          className={`c421 border ${
+            isDark
+              ? 'bg-[#1b1e27] border-[#2b2f3a] text-zinc-300 hover:bg-[#22262f]'
+              : 'bg-white border-slate-200 text-slate-600 hover:bg-slate-100'
+          }`}
+        >
+          <Download className="c218" />
+          <span>导出插图</span>
+        </button>
 
         {/* Day / Night Theme Toggle Switcher */}
         <button
