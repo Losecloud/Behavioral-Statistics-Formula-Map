@@ -1,0 +1,137 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+/* className 长串别名映射（自动生成） */
+@import "./aliases.css";
+
+/* 显式声明扫描源：确保 src 下所有组件的 Tailwind 工具类都被完整生成 */
+@source "./**/*.{ts,tsx}";
+@source "./App.tsx";
+@source "./components";
+@source "./data";
+
+/* 右侧公式详情弹窗：KaTeX 默认 .katex-base 为 nowrap + min-content，
+   中文长句不换行会撑出横向滚动条；此处放开换行并允许必要时断行 */
+.c27 .katex .katex-base {
+  white-space: normal;
+  width: auto;
+  overflow-wrap: anywhere;
+}
+
+/* 主公式区（自适应缩放容器）保持单行整体缩放，不参与换行 */
+.c27 .c6 .katex .katex-base {
+  white-space: nowrap;
+  width: min-content;
+  overflow-wrap: normal;
+}
+
+/* 画布卡片文本禁选，避免拖拽或点击时误选；右侧详情窗不在 .c139 内，仍可选中复制 */
+.c139 .c6,
+.c139 .c237,
+.c139 .select-text {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* 章节按钮激活时，章名从数字后弹性展开 */
+.chapter-tab-name {
+  display: inline-block;
+  max-width: 0;
+  opacity: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  vertical-align: bottom;
+  transform: translateX(-2px);
+  transition:
+    max-width 0.32s cubic-bezier(0.33, 1.08, 0.5, 1),
+    opacity 0.2s ease,
+    transform 0.32s cubic-bezier(0.33, 1.08, 0.5, 1);
+}
+.chapter-tab-name.is-open {
+  max-width: 240px;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.dark .c27 {
+  scrollbar-width: thin;
+  scrollbar-color: #3a4150 #0f1115;
+}
+.dark .c27::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.dark .c27::-webkit-scrollbar-track {
+  background: #0f1115;
+  border-radius: 4px;
+}
+.dark .c27::-webkit-scrollbar-thumb {
+  background: #343a47;
+  border: 2px solid #0f1115;
+  border-radius: 4px;
+}
+.dark .c27::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}
+.dark .c27::-webkit-scrollbar-corner {
+  background: #0f1115;
+}
+/* 表格滚动条：深浅主题各自适配（sheet2 附录数值表 / sheet3 15章全书公式速查） */
+.table-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+.table-scroll::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+.table-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.table-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  border-radius: 5px;
+}
+.table-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+.table-scroll::-webkit-scrollbar-corner {
+  background: transparent;
+}
+.dark .table-scroll {
+  scrollbar-color: #343a47 transparent;
+}
+.dark .table-scroll::-webkit-scrollbar-thumb {
+  background: #343a47;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  border-radius: 5px;
+}
+.dark .table-scroll::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+/* 按需求：移除 .p-6 的内边距（表格区域贴边显示） */
+.p-6 {
+  padding: 0;
+}
+
+/* sheet4 随机抽题练习：题干 / 答案里的行内公式与中文混排 */
+.practice-view .katex {
+  font-size: 1.03em;
+}
+.practice-view p {
+  overflow-wrap: anywhere;
+}
+.practice-view .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+.practice-view textarea {
+  scrollbar-width: thin;
+}

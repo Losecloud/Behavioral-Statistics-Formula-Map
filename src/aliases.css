@@ -1,0 +1,425 @@
+/* className 长串别名映射表：.cN 与原始 Tailwind 工具类的对应关系（由脚本生成，可手改；组件里也可直接使用普通工具类） */
+.c1 { @apply flex flex-col w-screen h-screen overflow-hidden font-sans antialiased transition-colors duration-200; }
+.c2 { @apply bg-[#0a0b0e] text-zinc-100; }
+.c3 { @apply bg-[#f8fafc] text-slate-800; }
+.c4 { @apply relative flex-1 w-full h-full overflow-hidden; }
+.c5 { @apply w-full max-w-full flex items-center justify-center overflow-visible; }
+.c6 { @apply inline-flex items-center justify-center max-w-none select-text; }
+.c7 { @apply fixed top-16 right-4 bottom-4 w-96 md:w-[460px] backdrop-blur-md rounded-2xl border shadow-2xl flex flex-col z-40 overflow-hidden transition-all duration-300; }
+.c8 { @apply bg-[#10131a]/98 border-[#262b38] text-zinc-100 shadow-[0_20px_60px_rgba(0,0,0,0.85)]; }
+.c9 { @apply bg-white/95 border-slate-200 text-slate-800 shadow-2xl; }
+.c10 { @apply px-5 py-4 border-b flex items-center justify-between; }
+.c11 { @apply bg-[#141822] border-[#222734]; }
+.c12 { @apply bg-slate-50/80 border-slate-100; }
+.c13 { @apply flex flex-col; }
+.c14 { @apply text-xs font-medium tracking-wide; }
+.c15 { @apply text-zinc-400; }
+.c16 { @apply text-slate-500; }
+.c17 { @apply mx-1.5; }
+.c18 { @apply text-sky-400 font-semibold; }
+.c19 { @apply text-sky-600 font-semibold; }
+.c20 { @apply text-base font-bold mt-0.5; }
+.c21 { @apply text-white; }
+.c22 { @apply text-slate-900; }
+.c23 { @apply p-1.5 rounded-lg transition-colors; }
+.c24 { @apply text-zinc-400 hover:text-white hover:bg-[#202533]; }
+.c25 { @apply text-slate-400 hover:text-slate-700 hover:bg-slate-100; }
+.c26 { @apply w-5 h-5; }
+.c27 { @apply flex-1 overflow-y-auto p-5; }
+.c28 { @apply p-4 rounded-xl flex flex-col items-center justify-center text-center shadow-inner border; }
+.c29 { @apply bg-[#0a0d13] border-[#202533] text-white; }
+.c30 { @apply bg-slate-900 border-slate-800 text-white; }
+.c31 { @apply text-xs text-zinc-400 mb-2 font-mono; }
+.c32 { @apply py-2 overflow-x-clip max-w-full w-full flex items-center justify-center; }
+.c33 { @apply text-sky-300 font-serif leading-relaxed; }
+.c34 { @apply text-sm md:text-base; }
+.c35 { @apply text-base md:text-lg; }
+.c36 { @apply text-lg md:text-xl; }
+.c37 { @apply mt-2 pt-2 border-t w-full text-xs flex items-center justify-center gap-1; }
+.c38 { @apply border-[#1e2330] text-zinc-300; }
+.c39 { @apply border-slate-800 text-slate-300; }
+.c40 { @apply text-zinc-400 font-mono; }
+.c41 { @apply text-amber-300 ml-1; }
+.c42 { @apply p-3.5 rounded-xl border text-xs; }
+.c43 { @apply bg-[#121622] border-[#222838]; }
+.c44 { @apply bg-slate-50 border-slate-200; }
+.c45 { @apply flex items-center gap-1.5 font-semibold mb-2.5; }
+.c46 { @apply text-sky-300; }
+.c47 { @apply text-sky-800; }
+.c48 { @apply w-3.5 h-3.5 text-sky-400; }
+.c49 { @apply flex items-center justify-between px-3 py-2 rounded-lg text-xs; }
+.c50 { @apply bg-[#0b0e14] border border-[#1e2330]; }
+.c51 { @apply bg-white border border-slate-200/80; }
+.c52 { @apply font-serif text-[13px] text-sky-400 font-semibold shrink-0; }
+.c53 { @apply font-medium; }
+.c54 { @apply text-zinc-300; }
+.c55 { @apply text-slate-700; }
+.c56 { @apply flex items-center gap-2 text-xs font-semibold uppercase tracking-wider; }
+.c57 { @apply w-4 h-4 text-sky-400; }
+.c58 { @apply grid grid-cols-1 gap-2.5 text-xs; }
+.c59 { @apply p-3 rounded-lg border; }
+.c60 { @apply bg-[#0c1f33] border-sky-800/80 text-sky-200; }
+.c61 { @apply bg-sky-50/80 border-sky-100 text-slate-700; }
+.c62 { @apply font-semibold mb-1 flex items-center justify-between; }
+.c63 { @apply text-[10px] font-mono opacity-80; }
+.c64 { @apply bg-[#2b1e11] border-amber-800/80 text-amber-200; }
+.c65 { @apply bg-amber-50/80 border-amber-100 text-slate-700; }
+.c66 { @apply text-amber-300; }
+.c67 { @apply text-amber-800; }
+.c68 { @apply bg-[#1a1733] border-indigo-800/80 text-indigo-200; }
+.c69 { @apply bg-indigo-50/80 border-indigo-100 text-slate-700; }
+.c70 { @apply text-indigo-300; }
+.c71 { @apply text-indigo-800; }
+.c72 { @apply font-mono; }
+.c73 { @apply bg-[#151821] border-[#272c3a] text-zinc-300; }
+.c74 { @apply bg-slate-50 border-slate-200 text-slate-600; }
+.c75 { @apply font-semibold mb-1; }
+.c76 { @apply text-zinc-200; }
+.c77 { @apply text-slate-800; }
+.c78 { @apply p-3.5 rounded-xl border text-xs leading-relaxed; }
+.c79 { @apply bg-[#0e261d] border-emerald-800/80 text-emerald-200; }
+.c80 { @apply bg-emerald-50/80 border-emerald-100 text-emerald-900; }
+.c81 { @apply flex items-center gap-1.5 font-semibold mb-1; }
+.c82 { @apply text-emerald-300; }
+.c83 { @apply text-emerald-800; }
+.c84 { @apply w-4 h-4 text-emerald-400 shrink-0; }
+.c85 { @apply text-xs font-semibold flex items-center justify-between; }
+.c86 { @apply text-[11px] opacity-70; }
+.c87 { @apply text-xs italic p-2.5 rounded-lg border; }
+.c88 { @apply bg-[#14161f] border-[#222734] text-zinc-500; }
+.c89 { @apply bg-slate-50 border-slate-100 text-slate-400; }
+.c90 { @apply w-full text-left p-2.5 rounded-lg border transition-all flex items-center justify-between; }
+.c91 { @apply bg-[#141720] border-[#252a37] hover:bg-[#1c2230] hover:border-sky-400; }
+.c92 { @apply bg-white border-slate-200 hover:bg-sky-50/60 hover:border-sky-400; }
+.c93 { @apply flex flex-col truncate pr-2; }
+.c94 { @apply text-xs font-medium; }
+.c95 { @apply text-zinc-200 group-hover:text-sky-300; }
+.c96 { @apply text-slate-800 group-hover:text-sky-600; }
+.c97 { @apply text-[11px] font-mono truncate; }
+.c98 { @apply w-4 h-4 shrink-0 transition-transform group-hover:translate-x-0.5; }
+.c99 { @apply text-zinc-500 group-hover:text-sky-400; }
+.c100 { @apply text-slate-400 group-hover:text-sky-500; }
+.c101 { @apply text-xs font-semibold; }
+.c102 { @apply w-full text-left p-2 rounded-lg border transition-all flex items-center justify-between; }
+.c103 { @apply bg-[#141720] border-[#252a37] hover:bg-[#201933] hover:border-purple-400; }
+.c104 { @apply bg-white border-slate-100 hover:bg-purple-50/60 hover:border-purple-400; }
+.c105 { @apply text-zinc-200 group-hover:text-purple-300; }
+.c106 { @apply text-slate-700 group-hover:text-purple-600; }
+.c107 { @apply w-3.5 h-3.5 shrink-0; }
+.c108 { @apply text-zinc-500 group-hover:text-purple-400; }
+.c109 { @apply text-slate-400 group-hover:text-purple-500; }
+.c110 { @apply p-3.5 rounded-xl border; }
+.c111 { @apply bg-[#13161f] border-[#252a37] text-zinc-200; }
+.c112 { @apply bg-slate-50 border-slate-200 text-slate-800; }
+.c113 { @apply flex items-center gap-1.5 text-xs font-semibold; }
+.c114 { @apply w-4 h-4 text-indigo-400; }
+.c115 { @apply text-[11px]; }
+.c116 { @apply text-xs; }
+.c117 { @apply flex items-center justify-between; }
+.c118 { @apply w-32 accent-sky-400 cursor-pointer; }
+.c119 { @apply pt-2 border-t border-inherit grid grid-cols-2 gap-2 text-center text-xs; }
+.c120 { @apply p-1.5 rounded border; }
+.c121 { @apply bg-[#0a0d13] border-[#222734]; }
+.c122 { @apply bg-white border-slate-200; }
+.c123 { @apply text-[10px] opacity-70; }
+.c124 { @apply font-mono font-semibold; }
+.c125 { @apply font-mono font-semibold text-sky-400; }
+.c126 { @apply font-mono font-bold text-indigo-400; }
+.c127 { @apply font-mono font-bold text-emerald-400; }
+.c128 { @apply text-[10px] text-center font-mono opacity-80; }
+.c129 { @apply bg-[#2b1d10] border-amber-800/80 text-amber-200; }
+.c130 { @apply bg-amber-50/90 border-amber-200 text-amber-900; }
+.c131 { @apply text-amber-900; }
+.c132 { @apply w-4 h-4 text-amber-400 shrink-0; }
+.c133 { @apply p-3 border-t flex items-center justify-between text-xs; }
+.c134 { @apply bg-slate-50 border-slate-100; }
+.c135 { @apply font-mono opacity-70; }
+.c136 { @apply px-3 py-1.5 text-xs font-medium rounded-lg transition-colors; }
+.c137 { @apply text-zinc-300 hover:text-white hover:bg-[#202533]; }
+.c138 { @apply text-slate-700 hover:text-slate-900 hover:bg-slate-200; }
+.c139 { @apply relative w-full h-full overflow-hidden select-none cursor-grab transition-colors duration-200; }
+.c140 { @apply bg-[#0a0b0e]; }
+.c141 { @apply bg-[#f8fafc]; }
+.c142 { @apply cursor-grabbing; }
+.c143 { @apply absolute inset-0 pointer-events-none opacity-30; }
+.c144 { @apply absolute inset-0 w-full h-full pointer-events-none; }
+.c145 { @apply transition-opacity duration-300; }
+.c146 { @apply select-none tracking-wide font-sans; }
+.c147 { @apply select-none font-sans; }
+.c148 { @apply absolute inset-0 pointer-events-none; }
+.c149 { @apply bg-[#1e212b] text-zinc-300 border border-[#2d3240]; }
+.c150 { @apply bg-slate-100 text-slate-700 border border-slate-200; }
+.c151 { @apply bg-[#152336] text-sky-200 border border-sky-800/80; }
+.c152 { @apply bg-sky-50 text-sky-800 border border-sky-200; }
+.c153 { @apply bg-[#2b1f13] text-amber-200 border border-amber-800/80; }
+.c154 { @apply bg-amber-50 text-amber-800 border border-amber-200; }
+.c155 { @apply bg-[#25283a] text-zinc-100 border border-[#3c425e] font-semibold; }
+.c156 { @apply bg-indigo-50 text-indigo-800 border border-indigo-200 font-semibold; }
+.c157 { @apply bg-[#291722] text-rose-200 border border-rose-800/80; }
+.c158 { @apply bg-rose-50 text-rose-800 border border-rose-200; }
+.c159 { @apply bg-[#12261d] text-emerald-200 border border-emerald-800/80; }
+.c160 { @apply bg-emerald-50 text-emerald-800 border border-emerald-200; }
+.c161 { @apply absolute pointer-events-auto flex flex-col rounded-xl transition-all duration-200 cursor-pointer; }
+.c162 { @apply flex-1 p-3.5 flex flex-col justify-between overflow-hidden; }
+.c163 { @apply flex items-center justify-between gap-1 text-[11px] shrink-0; }
+.c164 { @apply font-medium truncate; }
+.c165 { @apply px-1.5 py-0.5 rounded text-[10px] tracking-tight; }
+.c166 { @apply font-semibold text-xs truncate mt-0.5 shrink-0; }
+.c167 { @apply text-sky-950; }
+.c168 { @apply text-zinc-100; }
+.c169 { @apply flex-1 my-1.5 px-2 py-1 rounded-lg flex flex-col items-center justify-center text-center overflow-hidden transition-colors; }
+.c170 { @apply bg-[#081220] border border-sky-500/50 text-white shadow-inner; }
+.c171 { @apply bg-white border border-sky-300 text-slate-900 shadow-inner; }
+.c172 { @apply bg-[#0c0d11] border border-[#1f222b] text-zinc-100; }
+.c173 { @apply bg-slate-50 border border-slate-100 text-slate-800; }
+.c174 { @apply font-serif leading-tight; }
+.c175 { @apply text-sky-200 font-semibold; }
+.c176 { @apply text-sky-900 font-semibold; }
+.c177 { @apply text-[13px] md:text-sm; }
+.c178 { @apply text-[10px] font-mono mt-1 pt-0.5 border-t w-full; }
+.c179 { @apply text-sky-300/80 border-sky-800/60; }
+.c180 { @apply text-sky-700/80 border-sky-200; }
+.c181 { @apply text-zinc-400 border-[#1e212a]; }
+.c182 { @apply text-slate-500 border-slate-200; }
+.c183 { @apply text-[10px]; }
+.c184 { @apply relative overflow-hidden mt-auto pt-1.5 text-[11px] shrink-0; }
+.c185 { @apply border-sky-500/40; }
+.c186 { @apply border-sky-300; }
+.c187 { @apply border-[#222633]; }
+.c188 { @apply border-slate-100; }
+.c189 { @apply flex flex-col items-start gap-0.5; }
+.c190 { @apply flex items-center gap-1.5 leading-tight truncate text-[11px] px-1 py-0.5 rounded max-w-full cursor-pointer transition-colors; }
+.c191 { @apply bg-sky-500/25 border border-sky-400 text-sky-200; }
+.c192 { @apply bg-sky-100 border border-sky-400 text-sky-900 font-medium; }
+.c193 { @apply bg-[#1f2937] text-sky-300; }
+.c194 { @apply bg-sky-50 text-sky-700; }
+.c195 { @apply hover:bg-[#1a1d26] text-zinc-300; }
+.c196 { @apply hover:bg-slate-100 text-slate-700; }
+.c197 { @apply shrink-0 font-serif; }
+.c198 { @apply text-[11px] font-semibold; }
+.c199 { @apply text-sky-400; }
+.c200 { @apply text-sky-600; }
+.c201 { @apply text-[10px] shrink-0; }
+.c202 { @apply text-zinc-500; }
+.c203 { @apply text-slate-400; }
+.c204 { @apply truncate text-[10.5px]; }
+.c205 { @apply text-[10px] italic truncate; }
+.c206 { @apply absolute bottom-6 left-1/2 -translate-x-1/2 flex items-center gap-1.5 p-1.5 rounded-xl shadow-2xl z-20 border backdrop-blur-md transition-colors; }
+.c207 { @apply bg-[#14161c]/95 border-[#262933] text-zinc-300; }
+.c208 { @apply bg-white/95 border-slate-200 text-slate-700; }
+.c209 { @apply p-2 rounded-lg transition-colors; }
+.c210 { @apply hover:bg-[#1e222b] hover:text-white; }
+.c211 { @apply hover:bg-slate-100 hover:text-slate-900; }
+.c212 { @apply w-4 h-4; }
+.c213 { @apply px-2.5 py-1 text-xs font-mono font-medium rounded-lg transition-colors; }
+.c214 { @apply w-[1px] h-4 mx-1; }
+.c215 { @apply bg-[#262933]; }
+.c216 { @apply bg-slate-200; }
+.c217 { @apply flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium transition-colors; }
+.c218 { @apply w-3.5 h-3.5; }
+.c219 { @apply bg-zinc-800 text-white; }
+.c220 { @apply bg-sky-100 text-sky-700; }
+.c221 { @apply absolute bottom-6 left-6 p-2 rounded-xl shadow-2xl z-20 w-56 h-38 flex flex-col border backdrop-blur-md transition-colors; }
+.c222 { @apply bg-[#14161c]/95 border-[#262933]; }
+.c223 { @apply bg-white/95 border-slate-200; }
+.c224 { @apply flex items-center justify-between text-[11px] font-medium mb-1 px-1; }
+.c225 { @apply text-[10px] font-mono; }
+.c226 { @apply relative flex-1 rounded-lg overflow-hidden cursor-crosshair border; }
+.c227 { @apply bg-[#090a0d] border-[#20232b]; }
+.c228 { @apply bg-slate-100 border-slate-200; }
+.c229 { @apply absolute rounded-full -translate-x-1/2 -translate-y-1/2 transition-all; }
+.c230 { @apply w-3.5 h-3.5 bg-sky-400 ring-2 ring-white z-10 scale-125; }
+.c231 { @apply w-3.5 h-3.5 bg-sky-600 ring-2 ring-white z-10 scale-125; }
+.c232 { @apply w-1.5 h-1.5 bg-zinc-600; }
+.c233 { @apply w-1.5 h-1.5 bg-slate-400; }
+.c234 { @apply absolute border-2 pointer-events-none rounded; }
+.c235 { @apply border-sky-400 bg-sky-400/10; }
+.c236 { @apply border-sky-600 bg-sky-600/10; }
+.c237 { @apply inline-block max-w-full select-text; }
+.c238 { @apply w-full h-full flex flex-col overflow-hidden transition-colors duration-200; }
+.c239 { @apply bg-white text-slate-800; }
+.c240 { @apply px-6 py-3 border-b flex items-center justify-between; }
+.c241 { @apply bg-[#0e1015] border-[#21242d]; }
+.c242 { @apply bg-slate-50/80 border-slate-200; }
+.c243 { @apply flex items-center gap-1 p-1 rounded-lg; }
+.c244 { @apply bg-[#161821]; }
+.c245 { @apply bg-slate-200/80; }
+.c246 { @apply flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-md transition-colors; }
+.c247 { @apply bg-zinc-800 text-white shadow-sm; }
+.c248 { @apply bg-white text-slate-900 shadow-sm; }
+.c249 { @apply text-zinc-400 hover:text-white; }
+.c250 { @apply text-slate-600 hover:text-slate-900; }
+.c251 { @apply flex items-center gap-2; }
+.c252 { @apply flex items-center gap-1 mr-2 p-1 rounded-lg border; }
+.c253 { @apply bg-[#14161f] border-[#252834]; }
+.c254 { @apply p-1 rounded; }
+.c255 { @apply text-zinc-300 hover:bg-zinc-800; }
+.c256 { @apply text-slate-600 hover:bg-white; }
+.c257 { @apply text-[11px] font-mono px-2 opacity-70; }
+.c258 { @apply flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg border transition-colors; }
+.c259 { @apply border-[#2c303c] bg-[#14161d] text-zinc-200 hover:bg-[#1e222c]; }
+.c260 { @apply border-slate-200 bg-white text-slate-700 hover:bg-slate-50; }
+.c261 { @apply w-3.5 h-3.5 text-emerald-500; }
+.c262 { @apply flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg transition-colors; }
+.c263 { @apply bg-zinc-100 text-zinc-900 hover:bg-white; }
+.c264 { @apply bg-slate-900 text-white hover:bg-slate-800; }
+.c265 { @apply flex-1 overflow-auto p-6 flex items-start justify-center; }
+.c266 { @apply p-6 max-w-xl text-center rounded-xl border; }
+.c267 { @apply bg-rose-950/40 border-rose-900 text-rose-300; }
+.c268 { @apply bg-rose-50 border-rose-200 text-rose-800; }
+.c269 { @apply font-semibold text-sm mb-1; }
+.c270 { @apply mt-4 text-xs opacity-75; }
+.c271 { @apply transition-transform duration-150 origin-top flex justify-center py-6; }
+.c272 { @apply w-full max-w-4xl h-full flex flex-col; }
+.c273 { @apply mb-2 text-xs flex items-center justify-between; }
+.c274 { @apply font-mono text-[11px]; }
+.c275 { @apply flex-1 p-5 rounded-xl font-mono text-xs overflow-auto leading-relaxed border shadow-inner select-text; }
+.c276 { @apply bg-[#090a0d] border-[#222530] text-zinc-200; }
+.c277 { @apply bg-slate-950 border-slate-800 text-slate-200; }
+.c278 { @apply fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/75 backdrop-blur-sm duration-200; }
+.c279 { @apply relative w-full max-w-4xl max-h-[90vh] rounded-2xl border shadow-2xl flex flex-col overflow-hidden transition-colors; }
+.c280 { @apply bg-[#10131a] border-[#262b38] text-zinc-100; }
+.c281 { @apply bg-white border-slate-200 text-slate-800; }
+.c282 { @apply px-6 py-4 border-b flex items-center justify-between; }
+.c283 { @apply text-base font-bold flex items-center gap-2; }
+.c284 { @apply text-xs; margin-top: calc(var(--spacing) * 1.5); }
+.c285 { @apply flex-1 overflow-y-auto p-6 text-xs leading-relaxed; }
+.c286 { @apply p-4 rounded-xl text-center shadow-lg border; }
+.c287 { @apply bg-[#0a0d13] border-[#222734] text-white; }
+.c288 { @apply text-xs font-mono text-sky-400 mb-1; }
+.c289 { @apply py-2 text-base md:text-lg font-serif; }
+.c290 { @apply text-xs text-zinc-400 mt-2 max-w-2xl mx-auto leading-relaxed; }
+.c291 { @apply p-4 rounded-xl border; }
+.c292 { @apply bg-[#131620] border-[#242938]; }
+.c293 { @apply bg-sky-50/50 border-sky-100; }
+.c294 { @apply font-bold flex items-center gap-1.5 text-sm text-sky-400; }
+.c295 { @apply grid grid-cols-1 md:grid-cols-4 gap-3 text-center; }
+.c296 { @apply p-3 rounded-lg border transition-all cursor-pointer; }
+.c297 { @apply bg-[#0c0f16] border-[#222735] hover:border-sky-400 text-zinc-200; }
+.c298 { @apply bg-white border-sky-200 hover:border-sky-500 text-slate-800; }
+.c299 { @apply font-semibold text-sky-400; }
+.c300 { @apply font-mono text-[11px] opacity-70 mt-1; }
+.c301 { @apply mt-2 text-xs font-serif; }
+.c302 { @apply font-bold flex items-center gap-2 text-sm; }
+.c303 { @apply w-4 h-4 text-purple-400; }
+.c304 { @apply border rounded-xl overflow-hidden; }
+.c305 { @apply border-[#262b38]; }
+.c306 { @apply border-slate-200; }
+.c307 { @apply w-full text-left text-xs; }
+.c308 { @apply font-semibold; }
+.c309 { @apply bg-[#161821] text-zinc-300; }
+.c310 { @apply bg-slate-100 text-slate-700; }
+.c311 { @apply p-3; }
+.c312 { @apply p-3 text-sky-400; }
+.c313 { @apply p-3 text-purple-400; }
+.c314 { @apply p-3 text-emerald-400; }
+.c315 { @apply hover:bg-[#151720]; }
+.c316 { @apply hover:bg-slate-50; }
+.c317 { @apply p-3 font-medium; }
+.c318 { @apply font-serif mt-0.5; }
+.c319 { @apply text-[11px] opacity-70 mt-0.5; }
+.c320 { @apply font-semibold text-purple-400; }
+.c321 { @apply p-3 text-emerald-400 font-medium; }
+.c322 { @apply p-3 opacity-60; }
+.c323 { @apply bg-[#0d2119] border-emerald-800/80 text-emerald-200; }
+.c324 { @apply bg-emerald-50 border-emerald-200 text-emerald-900; }
+.c325 { @apply font-bold text-sm mb-1 flex items-center gap-1.5 text-emerald-400; }
+.c326 { @apply leading-relaxed text-xs opacity-90; }
+.c327 { @apply p-4 border-t flex justify-end; }
+.c328 { @apply px-4 py-2 text-xs font-medium rounded-lg transition-colors; }
+.c329 { @apply text-zinc-900 bg-zinc-100 hover:bg-white; }
+.c330 { @apply text-white bg-slate-900 hover:bg-slate-800; }
+.c331 { @apply absolute top-4 left-6 right-6 z-20 flex flex-wrap items-center gap-2.5 pointer-events-none; }
+.c332 { @apply relative pointer-events-auto shrink-0; }
+.c333 { @apply relative; }
+.c334 { @apply w-3.5 h-3.5 absolute left-3 top-1/2 -translate-y-1/2; }
+.c335 { @apply w-64 md:w-72 pl-8 pr-7 py-1.5 text-xs rounded-lg shadow-md focus:outline-none transition-colors; }
+.c336 { @apply bg-[#14161c]/95 backdrop-blur-md border border-[#2b2f3a] text-zinc-100 placeholder-zinc-500 focus:ring-1 focus:ring-zinc-400 focus:border-zinc-400; }
+.c337 { @apply bg-white/95 backdrop-blur-md border border-slate-200 text-slate-800 placeholder-slate-400 focus:ring-1 focus:ring-sky-500 focus:border-sky-500; }
+.c338 { @apply absolute right-2 top-1/2 -translate-y-1/2; }
+.c339 { @apply text-zinc-400 hover:text-zinc-200; }
+.c340 { @apply text-slate-400 hover:text-slate-600; }
+.c341 { @apply w-3 h-3; }
+.c342 { @apply absolute top-full mt-1.5 left-0 w-80 md:w-96 rounded-xl shadow-2xl overflow-hidden py-1 z-30 border; }
+.c343 { @apply bg-[#161820] border-[#2d323e]; }
+.c344 { @apply px-3 py-1.5 text-[10px] font-semibold uppercase tracking-wider border-b; }
+.c345 { @apply text-zinc-400 border-[#262a34]; }
+.c346 { @apply text-slate-500 border-slate-100; }
+.c347 { @apply max-h-64 overflow-y-auto; }
+.c348 { @apply w-full text-left px-3 py-2 flex items-center justify-between border-b last:border-none transition-colors; }
+.c349 { @apply hover:bg-[#20242e] border-[#21242d]; }
+.c350 { @apply hover:bg-slate-50 border-slate-100; }
+.c351 { @apply text-zinc-100 group-hover:text-white; }
+.c352 { @apply text-slate-900 group-hover:text-sky-600; }
+.c353 { @apply text-[11px] truncate; }
+.c354 { @apply text-xs font-serif shrink-0; }
+.c355 { @apply flex flex-wrap items-center gap-1.5 p-1 rounded-lg backdrop-blur-md shadow-sm pointer-events-auto border transition-colors; }
+.c356 { @apply bg-[#14161c]/95 border-[#2b2f3a]; }
+.c357 { @apply px-2.5 py-1 text-[11px] font-medium rounded-md transition-colors whitespace-nowrap shrink-0; }
+.c358 { @apply bg-zinc-200 text-zinc-950 font-semibold shadow-xs; }
+.c359 { @apply bg-slate-900 text-white font-semibold shadow-xs; }
+.c360 { @apply text-zinc-400 hover:text-zinc-200 hover:bg-[#1e222b]; }
+.c361 { @apply text-slate-600 hover:text-slate-900 hover:bg-slate-100; }
+.c362 { @apply px-2.5 py-1 text-[11px] font-medium rounded-md transition-colors whitespace-nowrap shrink-0 flex items-center gap-1.5; }
+.c363 { @apply w-1.5 h-1.5 rounded-full; }
+.c364 { @apply bg-zinc-950; }
+.c365 { @apply bg-white; }
+.c366 { @apply bg-zinc-500; }
+.c367 { @apply bg-slate-400; }
+.c368 { @apply bg-slate-50 text-slate-900; }
+.c369 { @apply p-6 border-b flex flex-wrap items-center justify-between gap-4 transition-colors; }
+.c370 { @apply text-lg font-bold; }
+.c371 { @apply flex items-center gap-3; }
+.c372 { @apply w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2; }
+.c373 { @apply pl-9 pr-4 py-1.5 text-xs rounded-lg border focus:outline-none focus:ring-2; }
+.c374 { @apply border-[#2c303c] bg-[#14161d] text-zinc-100 placeholder-zinc-500 focus:ring-sky-400/30; }
+.c375 { @apply border-slate-200 bg-slate-50 text-slate-800 placeholder-slate-400 focus:ring-sky-500/30; }
+.c376 { @apply px-3 py-1.5 text-xs rounded-lg border focus:outline-none; }
+.c377 { @apply border-[#2c303c] bg-[#14161d] text-zinc-200; }
+.c378 { @apply border-slate-200 bg-slate-50 text-slate-800; }
+.c379 { @apply flex-1 overflow-auto p-6; }
+.c380 { @apply rounded-xl border shadow-sm overflow-hidden transition-colors; }
+.c381 { @apply bg-[#12141a] border-[#252833]; }
+.c382 { @apply w-full text-left text-xs border-collapse; }
+.c383 { @apply border-b font-semibold; }
+.c384 { @apply bg-[#161821] border-[#222530] text-zinc-300; }
+.c385 { @apply py-3 px-4 w-28; }
+.c386 { @apply py-3 px-4 w-40; }
+.c387 { @apply py-3 px-4 w-64; }
+.c388 { @apply py-3 px-4 w-44; }
+.c389 { @apply py-3 px-4; }
+.c390 { @apply py-3 px-4 text-center w-20; }
+.c391 { @apply transition-colors cursor-pointer; }
+.c392 { @apply hover:bg-[#1a1d26]; }
+.c393 { @apply hover:bg-sky-50/50; }
+.c394 { @apply py-3.5 px-4 font-mono text-[11px] whitespace-nowrap; }
+.c395 { @apply py-3.5 px-4 font-semibold; }
+.c396 { @apply py-3.5 px-4 font-serif; }
+.c397 { @apply text-sky-700; }
+.c398 { @apply py-3.5 px-4 font-mono text-[11px]; }
+.c399 { @apply text-slate-600; }
+.c400 { @apply truncate; }
+.c401 { @apply text-amber-400 font-semibold; }
+.c402 { @apply mt-1 pt-1 border-t border-dashed border-zinc-700/40 text-[10.5px]; }
+.c403 { @apply font-serif text-sky-400 font-semibold; }
+.c404 { @apply py-3.5 px-4 leading-relaxed; }
+.c405 { @apply mt-1 text-[11px] font-medium; }
+.c406 { @apply text-amber-700; }
+.c407 { @apply py-3.5 px-4 text-center; }
+.c408 { @apply text-zinc-400 hover:text-sky-400 hover:bg-[#202533]; }
+.c409 { @apply text-slate-400 hover:text-sky-600 hover:bg-sky-50; }
+.c410 { @apply grid grid-cols-[1fr_auto_1fr] items-center gap-6 px-6 py-3 border-b z-30 shrink-0 transition-colors duration-200; }
+.c411 { @apply bg-[#0e1014] border-[#21242c] text-zinc-100; }
+.c412 { @apply bg-white border-slate-200 text-slate-800 shadow-xs; }
+.c413 { @apply flex items-center gap-3 shrink-0; }
+.c414 { @apply text-base font-bold tracking-tight whitespace-nowrap shrink-0 transition-opacity hover:opacity-80; }
+.c415 { @apply hidden md:flex items-center justify-center gap-6 text-xs font-medium; }
+.c416 { @apply whitespace-nowrap shrink-0 py-1 transition-colors flex items-center gap-1.5; }
+.c417 { @apply text-zinc-100 font-semibold border-b-2 border-zinc-200; }
+.c418 { @apply text-sky-600 font-semibold border-b-2 border-sky-600; }
+.c419 { @apply hover:text-zinc-200; }
+.c420 { @apply hover:text-slate-900; }
+.c421 { @apply px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 flex items-center gap-1.5 shadow-sm; }
+.c422 { @apply p-1.5 rounded-lg border transition-colors flex items-center justify-center; }
+.c423 { @apply bg-[#161820] border-[#2b2f3a] text-amber-400 hover:bg-[#20242f] hover:text-amber-300; }
+.c424 { @apply bg-slate-100 border-slate-200 text-slate-700 hover:bg-slate-200 hover:text-slate-900; }

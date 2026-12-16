@@ -1,0 +1,1541 @@
+{
+  "format": "behavioral-stats-canvas-topology",
+  "version": 1,
+  "savedAt": "2026-10-27T12:45:52.391Z",
+  "canvas": {
+    "nodes": [
+      {
+        "id": "sum_x",
+        "name": "原始总和与样本容量 ⭐️",
+        "x": 120,
+        "y": 120,
+        "width": 290,
+        "height": 155,
+        "cluster": "foundation",
+        "chapter": "01 统计学入门"
+      },
+      {
+        "id": "freq_distribution",
+        "name": "频数分布与频数表 ⭐️",
+        "x": -230,
+        "y": 120,
+        "width": 290,
+        "height": 195,
+        "cluster": "foundation",
+        "chapter": "02 频数分布"
+      },
+      {
+        "id": "mean",
+        "name": "样本均值 / 总体均值 ⭐️",
+        "x": 120,
+        "y": 310,
+        "width": 290,
+        "height": 165,
+        "cluster": "foundation",
+        "chapter": "03 集中趋势的测量"
+      },
+      {
+        "id": "dev",
+        "name": "离均差 ⭐️",
+        "x": 120,
+        "y": 505,
+        "width": 290,
+        "height": 155,
+        "cluster": "foundation",
+        "chapter": "04 变异性"
+      },
+      {
+        "id": "ss",
+        "name": "离均差平方和 (SS) ⭐️",
+        "x": 460,
+        "y": 190,
+        "width": 290,
+        "height": 175,
+        "cluster": "foundation",
+        "chapter": "04 变异性"
+      },
+      {
+        "id": "df",
+        "name": "自由度 (Degrees of Freedom)",
+        "x": 460,
+        "y": 395,
+        "width": 290,
+        "height": 155,
+        "cluster": "foundation",
+        "chapter": "04 变异性"
+      },
+      {
+        "id": "sample_var",
+        "name": "样本方差与标准差 ⭐️",
+        "x": 460,
+        "y": 580,
+        "width": 290,
+        "height": 175,
+        "cluster": "foundation",
+        "chapter": "04 变异性"
+      },
+      {
+        "id": "population_var",
+        "name": "总体方差与总体标准差 ⭐️",
+        "x": 460,
+        "y": 790,
+        "width": 290,
+        "height": 175,
+        "cluster": "foundation",
+        "chapter": "04 变异性"
+      },
+      {
+        "id": "central_tendency",
+        "name": "集中趋势三指标：平均数 / 中位数 / 众数 ⭐️",
+        "x": -230,
+        "y": 380,
+        "width": 290,
+        "height": 205,
+        "cluster": "foundation",
+        "chapter": "03 集中趋势的测量"
+      },
+      {
+        "id": "skewness",
+        "name": "正偏态与负偏态 ⭐️",
+        "x": -230,
+        "y": 640,
+        "width": 290,
+        "height": 195,
+        "cluster": "foundation",
+        "chapter": "03 集中趋势的测量"
+      },
+      {
+        "id": "z_score",
+        "name": "个体 z 分数 (标准分数) ⭐️",
+        "x": 930,
+        "y": 120,
+        "width": 290,
+        "height": 160,
+        "cluster": "sampling",
+        "chapter": "05 z分数"
+      },
+      {
+        "id": "clt_mean",
+        "name": "中心极限定理 (CLT) ⭐️",
+        "x": 930,
+        "y": 310,
+        "width": 290,
+        "height": 160,
+        "cluster": "sampling",
+        "chapter": "07 样本均值的分布"
+      },
+      {
+        "id": "clt_se",
+        "name": "真实标准误 (Standard Error) ⭐️",
+        "x": 930,
+        "y": 500,
+        "width": 290,
+        "height": 165,
+        "cluster": "sampling",
+        "chapter": "07 样本均值的分布"
+      },
+      {
+        "id": "unit_normal",
+        "name": "正态分布与单位正态表 ⭐️",
+        "x": 1260,
+        "y": 120,
+        "width": 290,
+        "height": 165,
+        "cluster": "sampling",
+        "chapter": "06 概率和正态分布"
+      },
+      {
+        "id": "z_test_sample",
+        "name": "样本均值 z 检验 (σ已知) ⭐️",
+        "x": 1260,
+        "y": 400,
+        "width": 290,
+        "height": 175,
+        "cluster": "sampling",
+        "chapter": "08 假设检验介绍"
+      },
+      {
+        "id": "hypothesis_paradigm",
+        "name": "假设检验四步法与万能范式 ⭐️",
+        "x": 1710,
+        "y": 120,
+        "width": 330,
+        "height": 180,
+        "cluster": "paradigm",
+        "chapter": "08 假设检验介绍"
+      },
+      {
+        "id": "cohen_d",
+        "name": "效应大小 (Cohen's d) ⭐️",
+        "x": 1710,
+        "y": 330,
+        "width": 330,
+        "height": 160,
+        "cluster": "paradigm",
+        "chapter": "08 假设检验介绍"
+      },
+      {
+        "id": "fork_bifurcation",
+        "name": "核心分水岭：σ 未知时的分裂",
+        "x": 1710,
+        "y": 520,
+        "width": 330,
+        "height": 180,
+        "cluster": "paradigm",
+        "chapter": "09 t检验介绍"
+      },
+      {
+        "id": "critical_power",
+        "name": "拒绝域临界值表与检验力 ⭐️",
+        "x": 1710,
+        "y": 780,
+        "width": 330,
+        "height": 200,
+        "cluster": "paradigm",
+        "chapter": "08 假设检验介绍"
+      },
+      {
+        "id": "power_z",
+        "name": "z 检验的检验力计算 (Power) ⭐️",
+        "x": 1710,
+        "y": 1020,
+        "width": 330,
+        "height": 230,
+        "cluster": "paradigm",
+        "chapter": "08 假设检验介绍"
+      },
+      {
+        "id": "se_est",
+        "name": "估计标准误 (Estimated SE)",
+        "x": 2200,
+        "y": 120,
+        "width": 290,
+        "height": 175,
+        "cluster": "t_branch",
+        "chapter": "09 t检验介绍"
+      },
+      {
+        "id": "t_single",
+        "name": "单样本 t 统计量",
+        "x": 2200,
+        "y": 325,
+        "width": 290,
+        "height": 190,
+        "cluster": "t_branch",
+        "chapter": "09 t检验介绍"
+      },
+      {
+        "id": "ci_mean",
+        "name": "置信区间 (Confidence Interval)",
+        "x": 2200,
+        "y": 540,
+        "width": 290,
+        "height": 165,
+        "cluster": "t_branch",
+        "chapter": "09 t检验介绍"
+      },
+      {
+        "id": "t_effect_r2",
+        "name": "t 检验决定系数 (r²)",
+        "x": 2540,
+        "y": 325,
+        "width": 290,
+        "height": 175,
+        "cluster": "t_branch",
+        "chapter": "09 t检验介绍"
+      },
+      {
+        "id": "pooled_var",
+        "name": "合并方差 (Pooled Variance) ⭐️",
+        "x": 2540,
+        "y": 120,
+        "width": 290,
+        "height": 175,
+        "cluster": "t_branch",
+        "chapter": "10 两个独立样本t检验"
+      },
+      {
+        "id": "se_diff_indep",
+        "name": "独立均值差估计标准误 ⭐️",
+        "x": 2540,
+        "y": 530,
+        "width": 290,
+        "height": 165,
+        "cluster": "t_branch",
+        "chapter": "10 两个独立样本t检验"
+      },
+      {
+        "id": "t_independent",
+        "name": "两个独立样本 t 检验 ⭐️",
+        "x": 2880,
+        "y": 535,
+        "width": 290,
+        "height": 195,
+        "cluster": "t_branch",
+        "chapter": "10 两个独立样本t检验"
+      },
+      {
+        "id": "f_max",
+        "name": "方差齐性检验 (F-Max)",
+        "x": 2880,
+        "y": 340,
+        "width": 290,
+        "height": 165,
+        "cluster": "t_branch",
+        "chapter": "10 两个独立样本t检验"
+      },
+      {
+        "id": "d_score",
+        "name": "相关样本差异值 (D值) ⭐️",
+        "x": 2880,
+        "y": 120,
+        "width": 290,
+        "height": 160,
+        "cluster": "t_branch",
+        "chapter": "11 两个相关样本t检验"
+      },
+      {
+        "id": "se_diff_related",
+        "name": "差异均值标准误 (S_MD) ⭐️",
+        "x": 3220,
+        "y": 320,
+        "width": 290,
+        "height": 175,
+        "cluster": "t_branch",
+        "chapter": "11 两个相关样本t检验"
+      },
+      {
+        "id": "t_related",
+        "name": "两个相关样本 t 检验 ⭐️",
+        "x": 3220,
+        "y": 520,
+        "width": 290,
+        "height": 190,
+        "cluster": "t_branch",
+        "chapter": "11 两个相关样本t检验"
+      },
+      {
+        "id": "anova_concept",
+        "name": "ANOVA 缘起与 Alpha 膨胀",
+        "x": 2540,
+        "y": 880,
+        "width": 290,
+        "height": 165,
+        "cluster": "anova_branch",
+        "chapter": "12 方差分析介绍"
+      },
+      {
+        "id": "anova_symbols",
+        "name": "ANOVA 三大符号定义 (N, G, T)",
+        "x": 2200,
+        "y": 1075,
+        "width": 290,
+        "height": 185,
+        "cluster": "anova_branch",
+        "chapter": "12 方差分析介绍"
+      },
+      {
+        "id": "anova_ss_partition",
+        "name": "总平方和分解 (SS Partition)",
+        "x": 2540,
+        "y": 1075,
+        "width": 290,
+        "height": 190,
+        "cluster": "anova_branch",
+        "chapter": "12 方差分析介绍"
+      },
+      {
+        "id": "anova_df",
+        "name": "ANOVA 自由度分解",
+        "x": 2540,
+        "y": 1295,
+        "width": 290,
+        "height": 170,
+        "cluster": "anova_branch",
+        "chapter": "12 方差分析介绍"
+      },
+      {
+        "id": "anova_ms",
+        "name": "均方 (Mean Squares, MS)",
+        "x": 2880,
+        "y": 880,
+        "width": 290,
+        "height": 180,
+        "cluster": "anova_branch",
+        "chapter": "12 方差分析介绍"
+      },
+      {
+        "id": "f_ratio",
+        "name": "单因素 ANOVA F 比值（独立测量设计）",
+        "x": 2880,
+        "y": 1090,
+        "width": 290,
+        "height": 180,
+        "cluster": "anova_branch",
+        "chapter": "12 方差分析介绍"
+      },
+      {
+        "id": "post_hoc_tukey",
+        "name": "事后检验 (Tukey HSD 与 Scheffé)",
+        "x": 2880,
+        "y": 1300,
+        "width": 290,
+        "height": 170,
+        "cluster": "anova_branch",
+        "chapter": "12 方差分析介绍"
+      },
+      {
+        "id": "anova_eta2",
+        "name": "ANOVA 效应大小 (η² 与 偏η²)",
+        "x": 3220,
+        "y": 1105,
+        "width": 290,
+        "height": 175,
+        "cluster": "anova_branch",
+        "chapter": "12 方差分析介绍"
+      },
+      {
+        "id": "anova_repeated",
+        "name": "重复测量 ANOVA · 二阶段分解（重复测量设计）",
+        "x": 3220,
+        "y": 880,
+        "width": 290,
+        "height": 195,
+        "cluster": "anova_branch",
+        "chapter": "13 重复测量和双因素方差分析"
+      },
+      {
+        "id": "anova_twoway",
+        "name": "双因素 ANOVA 与交互作用",
+        "x": 3220,
+        "y": 1310,
+        "width": 290,
+        "height": 195,
+        "cluster": "anova_branch",
+        "chapter": "13 重复测量和双因素方差分析"
+      },
+      {
+        "id": "anova_twoway_ss",
+        "name": "双因素主效应与交互 SS / df",
+        "x": 3560,
+        "y": 1075,
+        "width": 290,
+        "height": 200,
+        "cluster": "anova_branch",
+        "chapter": "13 重复测量和双因素方差分析"
+      },
+      {
+        "id": "f_t_square_equiv",
+        "name": "终极大统一：F = t²",
+        "x": 3810,
+        "y": 535,
+        "width": 320,
+        "height": 195,
+        "cluster": "convergence",
+        "chapter": "12 方差分析介绍 / 10 两个独立样本t检验"
+      },
+      {
+        "id": "sp_covar",
+        "name": "离均差积和 (SP) ⭐️",
+        "x": 4310,
+        "y": 240,
+        "width": 290,
+        "height": 175,
+        "cluster": "relation_chi",
+        "chapter": "14 相关"
+      },
+      {
+        "id": "covariance_xy",
+        "name": "协方差 S_xy / σ_xy ⭐️",
+        "x": 4660,
+        "y": 240,
+        "width": 290,
+        "height": 185,
+        "cluster": "relation_chi",
+        "chapter": "商业数据分析 02 相关"
+      },
+      {
+        "id": "pearson_r",
+        "name": "皮尔逊相关系数 (r) ⭐️",
+        "x": 4310,
+        "y": 445,
+        "width": 290,
+        "height": 180,
+        "cluster": "relation_chi",
+        "chapter": "14 相关"
+      },
+      {
+        "id": "regression_line",
+        "name": "线性回归方程",
+        "x": 4310,
+        "y": 670,
+        "width": 290,
+        "height": 195,
+        "cluster": "relation_chi",
+        "chapter": "14 相关"
+      },
+      {
+        "id": "chi_square",
+        "name": "卡方检验 (拟合优度与独立性)",
+        "x": 5010,
+        "y": 655,
+        "width": 290,
+        "height": 180,
+        "cluster": "relation_chi",
+        "chapter": "15 卡方检验"
+      },
+      {
+        "id": "partial_correlation",
+        "name": "偏相关（控制第三变量）",
+        "x": 4310,
+        "y": 900,
+        "width": 290,
+        "height": 190,
+        "cluster": "relation_chi",
+        "chapter": "14 相关"
+      },
+      {
+        "id": "spearman_rank",
+        "name": "斯皮尔曼等级相关 (r_s)",
+        "x": 4660,
+        "y": 900,
+        "width": 290,
+        "height": 195,
+        "cluster": "relation_chi",
+        "chapter": "14 相关"
+      },
+      {
+        "id": "r_significance",
+        "name": "相关系数的显著性检验 (r → t)",
+        "x": 4660,
+        "y": 445,
+        "width": 290,
+        "height": 180,
+        "cluster": "relation_chi",
+        "chapter": "14 相关"
+      },
+      {
+        "id": "expected_freq",
+        "name": "期望频数 f_e（拟合优度 / 独立性）",
+        "x": 5010,
+        "y": 445,
+        "width": 290,
+        "height": 185,
+        "cluster": "relation_chi",
+        "chapter": "15 卡方检验"
+      },
+      {
+        "id": "chi_effect_size",
+        "name": "卡方效应量 (φ 与 Cramér's V)",
+        "x": 5010,
+        "y": 900,
+        "width": 290,
+        "height": 185,
+        "cluster": "relation_chi",
+        "chapter": "15 卡方检验"
+      },
+      {
+        "id": "se_est_regression",
+        "name": "回归估计标准误 (S_est)",
+        "x": 4660,
+        "y": 670,
+        "width": 290,
+        "height": 185,
+        "cluster": "relation_chi",
+        "chapter": "14 相关"
+      },
+      {
+        "id": "f_twoway",
+        "name": "双因素 F 检验 (A / B / A×B)",
+        "x": 3560,
+        "y": 1300,
+        "width": 290,
+        "height": 195,
+        "cluster": "anova_branch",
+        "chapter": "13 重复测量和双因素方差分析"
+      },
+      {
+        "id": "cv",
+        "name": "变异系数 CV（附极差）",
+        "x": 460,
+        "y": 1000,
+        "width": 290,
+        "height": 190,
+        "cluster": "foundation",
+        "chapter": "商业数据分析 02 描述统计"
+      },
+      {
+        "id": "percentile_iqr",
+        "name": "百分位数 / 四分位数 / IQR",
+        "x": 120,
+        "y": 700,
+        "width": 290,
+        "height": 190,
+        "cluster": "foundation",
+        "chapter": "商业数据分析 03 数据可视化"
+      },
+      {
+        "id": "boxplot_outlier",
+        "name": "箱线图五数概括与离群判据",
+        "x": 120,
+        "y": 930,
+        "width": 290,
+        "height": 195,
+        "cluster": "foundation",
+        "chapter": "商业数据分析 03 数据可视化"
+      },
+      {
+        "id": "euclidean_distance",
+        "name": "欧氏距离（聚类 / kNN 的相似度）",
+        "x": 930,
+        "y": 820,
+        "width": 290,
+        "height": 190,
+        "cluster": "data_mining",
+        "chapter": "商业数据分析 06 数据挖掘"
+      },
+      {
+        "id": "logistic_regression",
+        "name": "逻辑回归（Sigmoid 概率分类）",
+        "x": 930,
+        "y": 1040,
+        "width": 290,
+        "height": 195,
+        "cluster": "data_mining",
+        "chapter": "商业数据分析 06 数据挖掘"
+      },
+      {
+        "id": "classification_accuracy",
+        "name": "分类准确度 / 预测准确度",
+        "x": 1260,
+        "y": 1040,
+        "width": 290,
+        "height": 190,
+        "cluster": "data_mining",
+        "chapter": "商业数据分析 06 数据挖掘"
+      },
+      {
+        "id": "association_rules",
+        "name": "关联规则：支持度与置信度",
+        "x": 1260,
+        "y": 820,
+        "width": 290,
+        "height": 195,
+        "cluster": "data_mining",
+        "chapter": "商业数据分析 06 数据挖掘"
+      }
+    ],
+    "edges": [
+      {
+        "id": "e1",
+        "source": "sum_x",
+        "target": "mean",
+        "label": "除以 $n$"
+      },
+      {
+        "id": "e2",
+        "source": "sum_x",
+        "target": "ss",
+        "label": "计算式平方"
+      },
+      {
+        "id": "e3",
+        "source": "mean",
+        "target": "dev",
+        "label": "中心作差"
+      },
+      {
+        "id": "e4",
+        "source": "dev",
+        "target": "ss",
+        "label": "离均差平方和"
+      },
+      {
+        "id": "e5",
+        "source": "ss",
+        "target": "df",
+        "label": "约束 $n - 1$"
+      },
+      {
+        "id": "e6",
+        "source": "ss",
+        "target": "sample_var",
+        "label": "$SS / df$"
+      },
+      {
+        "id": "e7",
+        "source": "df",
+        "target": "sample_var",
+        "label": "无偏校正"
+      },
+      {
+        "id": "e8",
+        "source": "mean",
+        "target": "z_score",
+        "label": "中心定位"
+      },
+      {
+        "id": "e9",
+        "source": "sample_var",
+        "target": "z_score",
+        "label": "除以标准差"
+      },
+      {
+        "id": "e10",
+        "source": "z_score",
+        "target": "unit_normal",
+        "label": "单位正态曲线"
+      },
+      {
+        "id": "e11",
+        "source": "mean",
+        "target": "clt_mean",
+        "label": "均值的期望"
+      },
+      {
+        "id": "e12",
+        "source": "clt_mean",
+        "target": "clt_se",
+        "label": "抽样误差"
+      },
+      {
+        "id": "e13",
+        "source": "clt_se",
+        "target": "z_test_sample",
+        "label": "标准误分母"
+      },
+      {
+        "id": "e14",
+        "source": "z_test_sample",
+        "target": "hypothesis_paradigm",
+        "label": "检验四步法"
+      },
+      {
+        "id": "e15",
+        "source": "unit_normal",
+        "target": "hypothesis_paradigm",
+        "label": "临界拒绝域 $\\alpha$"
+      },
+      {
+        "id": "e16",
+        "source": "hypothesis_paradigm",
+        "target": "cohen_d",
+        "label": "效应大小"
+      },
+      {
+        "id": "e17",
+        "source": "z_test_sample",
+        "target": "fork_bifurcation",
+        "label": "$\\sigma$ 未知时升级",
+        "type": "branch_split"
+      },
+      {
+        "id": "e18",
+        "source": "hypothesis_paradigm",
+        "target": "fork_bifurcation",
+        "label": "范式传承",
+        "type": "branch_split"
+      },
+      {
+        "id": "e19",
+        "source": "fork_bifurcation",
+        "target": "se_est",
+        "label": "样本标准误 $S_M$",
+        "type": "noise_feed"
+      },
+      {
+        "id": "e20",
+        "source": "se_est",
+        "target": "t_single",
+        "label": "单样本检验"
+      },
+      {
+        "id": "e21",
+        "source": "t_single",
+        "target": "ci_mean",
+        "label": "区间估计 $\\mu$"
+      },
+      {
+        "id": "e22",
+        "source": "t_single",
+        "target": "t_effect_r2",
+        "label": "方差解释率 $r^2$"
+      },
+      {
+        "id": "e23",
+        "source": "se_est",
+        "target": "pooled_var",
+        "label": "两组独立方差"
+      },
+      {
+        "id": "e24",
+        "source": "pooled_var",
+        "target": "se_diff_indep",
+        "label": "均差标准误 $S_{(M_1-M_2)}$",
+        "type": "noise_feed"
+      },
+      {
+        "id": "e25",
+        "source": "pooled_var",
+        "target": "f_max",
+        "label": "齐性检验"
+      },
+      {
+        "id": "e26",
+        "source": "se_diff_indep",
+        "target": "t_independent",
+        "label": "双独立样本 $t$"
+      },
+      {
+        "id": "e27",
+        "source": "sum_x",
+        "target": "d_score",
+        "label": "配对相减"
+      },
+      {
+        "id": "e28",
+        "source": "d_score",
+        "target": "se_diff_related",
+        "label": "差值标准误 $S_{M_D}$",
+        "type": "noise_feed"
+      },
+      {
+        "id": "e29",
+        "source": "se_diff_related",
+        "target": "t_related",
+        "label": "相关配对样本 $t$"
+      },
+      {
+        "id": "e30",
+        "source": "fork_bifurcation",
+        "target": "anova_concept",
+        "label": "组数 $k \\ge 3$ 升级",
+        "type": "branch_split"
+      },
+      {
+        "id": "e31",
+        "source": "anova_concept",
+        "target": "anova_ss_partition",
+        "label": "总方差切分"
+      },
+      {
+        "id": "e32",
+        "source": "anova_concept",
+        "target": "anova_df",
+        "label": "自由度拆解"
+      },
+      {
+        "id": "e33",
+        "source": "anova_ss_partition",
+        "target": "anova_ms",
+        "label": "$SS / df$"
+      },
+      {
+        "id": "e34",
+        "source": "anova_df",
+        "target": "anova_ms",
+        "label": "自由度匹配"
+      },
+      {
+        "id": "e35",
+        "source": "anova_ms",
+        "target": "f_ratio",
+        "label": "$MS_{间} / MS_{内}$",
+        "type": "primary"
+      },
+      {
+        "id": "e36",
+        "source": "f_ratio",
+        "target": "post_hoc_tukey",
+        "label": "拒绝 $H_0$ 后探查"
+      },
+      {
+        "id": "e37",
+        "source": "f_ratio",
+        "target": "anova_eta2",
+        "label": "计算效应量 $\\eta^2$"
+      },
+      {
+        "id": "e38",
+        "source": "anova_ms",
+        "target": "anova_repeated",
+        "label": "二阶剥离个体差",
+        "type": "primary"
+      },
+      {
+        "id": "e39",
+        "source": "t_related",
+        "target": "anova_repeated",
+        "label": "配对降噪思想贯通",
+        "type": "convergence"
+      },
+      {
+        "id": "e40",
+        "source": "anova_repeated",
+        "target": "anova_twoway",
+        "label": "双因素正交"
+      },
+      {
+        "id": "e41",
+        "source": "t_independent",
+        "target": "f_t_square_equiv",
+        "label": "$k = 2$ 时等价",
+        "type": "convergence"
+      },
+      {
+        "id": "e42",
+        "source": "f_ratio",
+        "target": "f_t_square_equiv",
+        "label": "$F \\equiv t^2$",
+        "type": "convergence"
+      },
+      {
+        "id": "e43",
+        "source": "ss",
+        "target": "sp_covar",
+        "label": "单变量平方→双变量积"
+      },
+      {
+        "id": "e44",
+        "source": "sp_covar",
+        "target": "pearson_r",
+        "label": "协变 / 标准基底"
+      },
+      {
+        "id": "e45",
+        "source": "f_t_square_equiv",
+        "target": "pearson_r",
+        "label": "$r$ 显著性检验等价 $t$"
+      },
+      {
+        "id": "e46",
+        "source": "pearson_r",
+        "target": "regression_line",
+        "label": "线性预测斜率 $b$"
+      },
+      {
+        "id": "e47",
+        "source": "sp_covar",
+        "target": "regression_line",
+        "label": "分子 $SP$"
+      },
+      {
+        "id": "e48",
+        "source": "hypothesis_paradigm",
+        "target": "chi_square",
+        "label": "非参数卡方检验"
+      },
+      {
+        "id": "e49",
+        "source": "freq_distribution",
+        "target": "sum_x",
+        "label": "$\\Sigma fX$ 即 $\\Sigma X$"
+      },
+      {
+        "id": "e50",
+        "source": "ss",
+        "target": "population_var",
+        "label": "$SS / N$",
+        "type": "noise_feed"
+      },
+      {
+        "id": "e51",
+        "source": "population_var",
+        "target": "z_score",
+        "label": "$\\sigma$ 作分母"
+      },
+      {
+        "id": "e52",
+        "source": "population_var",
+        "target": "clt_se",
+        "label": "$\\sigma$ 作分子"
+      },
+      {
+        "id": "e53",
+        "source": "population_var",
+        "target": "cohen_d",
+        "label": "$\\sigma$ 标准化"
+      },
+      {
+        "id": "e54",
+        "source": "hypothesis_paradigm",
+        "target": "critical_power",
+        "label": "拒绝域·两类错误"
+      },
+      {
+        "id": "e55",
+        "source": "unit_normal",
+        "target": "critical_power",
+        "label": "$\\alpha$ 对应临界 $z$"
+      },
+      {
+        "id": "e56",
+        "source": "sum_x",
+        "target": "anova_symbols",
+        "label": "$G = \\Sigma X$"
+      },
+      {
+        "id": "e57",
+        "source": "anova_symbols",
+        "target": "anova_ss_partition",
+        "label": "$G^2$、$T^2$ 代入",
+        "type": "signal_feed"
+      },
+      {
+        "id": "e58",
+        "source": "anova_twoway",
+        "target": "anova_twoway_ss",
+        "label": "分解 $SS_{处理间}$"
+      },
+      {
+        "id": "e59",
+        "source": "anova_symbols",
+        "target": "anova_twoway_ss",
+        "label": "提供 $N$、$G$、$T$"
+      },
+      {
+        "id": "e60",
+        "source": "pearson_r",
+        "target": "partial_correlation",
+        "label": "剔除 $Z$ 求净相关"
+      },
+      {
+        "id": "e61",
+        "source": "pearson_r",
+        "target": "spearman_rank",
+        "label": "等级化相关"
+      },
+      {
+        "id": "e62",
+        "source": "freq_distribution",
+        "target": "central_tendency",
+        "label": "排序与频数统计"
+      },
+      {
+        "id": "e63",
+        "source": "central_tendency",
+        "target": "skewness",
+        "label": "三者相对位置"
+      },
+      {
+        "id": "e64",
+        "source": "sp_covar",
+        "target": "covariance_xy",
+        "label": "按自由度平均"
+      },
+      {
+        "id": "e65",
+        "source": "covariance_xy",
+        "target": "pearson_r",
+        "label": "除以 $s_x s_y$ 标准化",
+        "sourceAnchor": "bottom",
+        "targetAnchor": "right",
+        "targetAnchorOffset": -15
+      },
+      {
+        "id": "e66",
+        "source": "pearson_r",
+        "target": "r_significance",
+        "label": "换算为 $t$ 检验"
+      },
+      {
+        "id": "e67",
+        "source": "expected_freq",
+        "target": "chi_square",
+        "label": "偏差平方 / 理论基准"
+      },
+      {
+        "id": "e68",
+        "source": "chi_square",
+        "target": "chi_effect_size",
+        "label": "除以 $n \\cdot df^*$"
+      },
+      {
+        "id": "e69",
+        "source": "regression_line",
+        "target": "se_est_regression",
+        "label": "残差按 $n-2$ 平均"
+      },
+      {
+        "id": "e70",
+        "source": "anova_twoway_ss",
+        "target": "f_twoway",
+        "label": "各效应除以误差均方"
+      },
+      {
+        "id": "e71",
+        "source": "mean",
+        "target": "cv",
+        "label": "除以均值 $M$"
+      },
+      {
+        "id": "e73",
+        "source": "central_tendency",
+        "target": "percentile_iqr",
+        "label": "按位置 $p$ 取分位"
+      },
+      {
+        "id": "e75",
+        "source": "percentile_iqr",
+        "target": "boxplot_outlier",
+        "label": "$1.5 \\times IQR$ 围栏",
+        "sourceAnchor": "bottom",
+        "targetAnchor": "top"
+      },
+      {
+        "id": "e76",
+        "source": "euclidean_distance",
+        "target": "classification_accuracy",
+        "label": "最近邻距离"
+      },
+      {
+        "id": "e77",
+        "source": "logistic_regression",
+        "target": "classification_accuracy",
+        "label": "概率阈值 0.5"
+      },
+      {
+        "id": "e78",
+        "source": "critical_power",
+        "target": "power_z",
+        "label": "检验力 $= 1 - \\beta$"
+      },
+      {
+        "id": "e79",
+        "source": "cohen_d",
+        "target": "power_z",
+        "label": "效应大小 $\\Delta$ 决定检验力",
+        "type": "signal_feed",
+        "sourceAnchor": "left",
+        "targetAnchor": "left",
+        "sourceAnchorOffset": 30,
+        "targetAnchorOffset": -30
+      }
+    ]
+  },
+  "illustrations": {
+    "anova_df": {
+      "activeId": "cammx049",
+      "images": [
+        {
+          "id": "cammx049",
+          "name": "fig12-6.png",
+          "path": "fig12-6.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/anova_df__cammx049__fig12-6.png"
+        }
+      ]
+    },
+    "anova_repeated": {
+      "activeId": "hkbqtoit",
+      "images": [
+        {
+          "id": "hkbqtoit",
+          "name": "fig13-1.png",
+          "path": "fig13-1.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/anova_repeated__hkbqtoit__fig13-1.png"
+        }
+      ]
+    },
+    "anova_ss_partition": {
+      "activeId": "7y0t4gw1",
+      "images": [
+        {
+          "id": "7y0t4gw1",
+          "name": "fig12-5.png",
+          "path": "fig12-5.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/anova_ss_partition__7y0t4gw1__fig12-5.png"
+        }
+      ]
+    },
+    "anova_twoway": {
+      "activeId": "hsb6j47g",
+      "images": [
+        {
+          "id": "hsb6j47g",
+          "name": "fig13-3.png",
+          "path": "fig13-3.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/anova_twoway__hsb6j47g__fig13-3.png"
+        }
+      ]
+    },
+    "anova_twoway_ss": {
+      "activeId": "tbafb2wt",
+      "images": [
+        {
+          "id": "9qd8jxej",
+          "name": "fig13-5.png",
+          "path": "fig13-5.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/anova_twoway_ss__9qd8jxej__fig13-5.png"
+        },
+        {
+          "id": "tbafb2wt",
+          "name": "fig13-2.png",
+          "path": "fig13-2.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/anova_twoway_ss__tbafb2wt__fig13-2.png"
+        }
+      ]
+    },
+    "central_tendency": {
+      "activeId": "tliq3wir",
+      "images": [
+        {
+          "id": "tliq3wir",
+          "name": "fig3-11.png",
+          "path": "fig3-11.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/central_tendency__tliq3wir__fig3-11.png"
+        }
+      ]
+    },
+    "ci_mean": {
+      "activeId": "dy6tn0ya",
+      "images": [
+        {
+          "id": "dy6tn0ya",
+          "name": "fig9-7.png",
+          "path": "fig9-7.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/ci_mean__dy6tn0ya__fig9-7.png"
+        },
+        {
+          "id": "8frhy7xt",
+          "name": "Snipaste_2026-10-21_19-27-09.jpg",
+          "path": "Snipaste_2026-10-21_19-27-09.jpg",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/ci_mean__8frhy7xt__Snipaste_2026-10-21_19-27-09.jpg"
+        }
+      ]
+    },
+    "clt_mean": {
+      "activeId": "187ggp4c",
+      "images": [
+        {
+          "id": "187ggp4c",
+          "name": "fig7-2.png",
+          "path": "fig7-2.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/clt_mean__187ggp4c__fig7-2.png"
+        }
+      ]
+    },
+    "clt_se": {
+      "activeId": "d1gp1eb0",
+      "images": [
+        {
+          "id": "d1gp1eb0",
+          "name": "Snipaste_2026-10-21_19-33-38.jpg",
+          "path": "Snipaste_2026-10-21_19-33-38.jpg",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/clt_se__d1gp1eb0__Snipaste_2026-10-21_19-33-38.jpg"
+        }
+      ]
+    },
+    "cohen_d": {
+      "activeId": "jubcehno",
+      "images": [
+        {
+          "id": "jubcehno",
+          "name": "Snipaste_2026-10-20_21-48-36.jpg",
+          "path": "Snipaste_2026-10-20_21-48-36.jpg",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/cohen_d__jubcehno__Snipaste_2026-10-20_21-48-36.jpg"
+        }
+      ]
+    },
+    "d_score": {
+      "activeId": "f2wlwm9u",
+      "images": [
+        {
+          "id": "f2wlwm9u",
+          "name": "fig11-1.png",
+          "path": "fig11-1.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/d_score__f2wlwm9u__fig11-1.png"
+        }
+      ]
+    },
+    "df": {
+      "activeId": "tozg9r7k",
+      "images": [
+        {
+          "id": "tozg9r7k",
+          "name": "fig4-4.png",
+          "path": "fig4-4.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/df__tozg9r7k__fig4-4.png"
+        },
+        {
+          "id": "hme81kik",
+          "name": "Snipaste_2026-10-21_19-35-55.jpg",
+          "path": "Snipaste_2026-10-21_19-35-55.jpg",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/df__hme81kik__Snipaste_2026-10-21_19-35-55.jpg"
+        }
+      ]
+    },
+    "fork_bifurcation": {
+      "activeId": "6ueonpso",
+      "images": [
+        {
+          "id": "6ueonpso",
+          "name": "Snipaste_2026-10-20_22-29-03.jpg",
+          "path": "Snipaste_2026-10-20_22-29-03.jpg",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/fork_bifurcation__6ueonpso__Snipaste_2026-10-20_22-29-03.jpg"
+        }
+      ]
+    },
+    "freq_distribution": {
+      "activeId": "6v2tejlw",
+      "images": [
+        {
+          "id": "6v2tejlw",
+          "name": "fig2-1.png",
+          "path": "fig2-1.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/freq_distribution__6v2tejlw__fig2-1.png"
+        }
+      ]
+    },
+    "hypothesis_paradigm": {
+      "activeId": "vxlnkhmb",
+      "images": [
+        {
+          "id": "vxlnkhmb",
+          "name": "fig8-1.png",
+          "path": "fig8-1.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/hypothesis_paradigm__vxlnkhmb__fig8-1.png"
+        },
+        {
+          "id": "kh8i221j",
+          "name": "fig8-2.png",
+          "path": "fig8-2.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/hypothesis_paradigm__kh8i221j__fig8-2.png"
+        }
+      ]
+    },
+    "pearson_r": {
+      "activeId": "0pbnqig8",
+      "images": [
+        {
+          "id": "0pbnqig8",
+          "name": "Snipaste_2026-10-20_21-43-39.jpg",
+          "path": "Snipaste_2026-10-20_21-43-39.jpg",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/pearson_r__0pbnqig8__Snipaste_2026-10-20_21-43-39.jpg"
+        }
+      ]
+    },
+    "population_var": {
+      "activeId": "eadkxgwy",
+      "images": [
+        {
+          "id": "eadkxgwy",
+          "name": "fig6-3.png",
+          "path": "fig6-3.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/population_var__eadkxgwy__fig6-3.png"
+        }
+      ]
+    },
+    "power_z": {
+      "activeId": "6mbqbeke",
+      "images": [
+        {
+          "id": "p3msjd2w",
+          "name": "检验力图1_负效应_阴影面积小.png",
+          "path": "检验力图1_负效应_阴影面积小.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/power_z__p3msjd2w__检验力图1_负效应_阴影面积小.png"
+        },
+        {
+          "id": "50qin29h",
+          "name": "检验力图2_负效应_阴影面积大.png",
+          "path": "检验力图2_负效应_阴影面积大.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/power_z__50qin29h__检验力图2_负效应_阴影面积大.png"
+        },
+        {
+          "id": "6mbqbeke",
+          "name": "检验力图3_正效应_阴影面积小.png",
+          "path": "检验力图3_正效应_阴影面积小.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/power_z__6mbqbeke__检验力图3_正效应_阴影面积小.png"
+        },
+        {
+          "id": "3hjcimst",
+          "name": "检验力图4_正效应_阴影面积大.png",
+          "path": "检验力图4_正效应_阴影面积大.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/power_z__3hjcimst__检验力图4_正效应_阴影面积大.png"
+        }
+      ]
+    },
+    "regression_line": {
+      "activeId": "z51jwgf6",
+      "images": [
+        {
+          "id": "z51jwgf6",
+          "name": "fig14-15.png",
+          "path": "fig14-15.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/regression_line__z51jwgf6__fig14-15.png"
+        }
+      ]
+    },
+    "skewness": {
+      "activeId": "ttbyish5",
+      "images": [
+        {
+          "id": "ttbyish5",
+          "name": "fig2-10.png",
+          "path": "fig2-10.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/skewness__ttbyish5__fig2-10.png"
+        }
+      ]
+    },
+    "spearman_rank": {
+      "activeId": "89iq5svs",
+      "images": [
+        {
+          "id": "89iq5svs",
+          "name": "Snipaste_2026-10-20_21-38-06.jpg",
+          "path": "Snipaste_2026-10-20_21-38-06.jpg",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/spearman_rank__89iq5svs__Snipaste_2026-10-20_21-38-06.jpg"
+        }
+      ]
+    },
+    "t_effect_r2": {
+      "activeId": "gq2aqono",
+      "images": [
+        {
+          "id": "gq2aqono",
+          "name": "Snipaste_2026-10-20_22-29-30.jpg",
+          "path": "Snipaste_2026-10-20_22-29-30.jpg",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/t_effect_r2__gq2aqono__Snipaste_2026-10-20_22-29-30.jpg"
+        }
+      ]
+    },
+    "t_independent": {
+      "activeId": "fer5qmvi",
+      "images": [
+        {
+          "id": "qe42b982",
+          "name": "Snipaste_2026-10-20_21-46-32.jpg",
+          "path": "Snipaste_2026-10-20_21-46-32.jpg",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/t_independent__qe42b982__Snipaste_2026-10-20_21-46-32.jpg"
+        },
+        {
+          "id": "fer5qmvi",
+          "name": "fig10-5.png",
+          "path": "fig10-5.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/t_independent__fer5qmvi__fig10-5.png"
+        }
+      ]
+    },
+    "t_single": {
+      "activeId": "wyt7m1rv",
+      "images": [
+        {
+          "id": "wyt7m1rv",
+          "name": "Snipaste_2026-10-20_22-29-03.jpg",
+          "path": "Snipaste_2026-10-20_22-29-03.jpg",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/t_single__wyt7m1rv__Snipaste_2026-10-20_22-29-03.jpg"
+        },
+        {
+          "id": "k5ucqktm",
+          "name": "fig9-1.png",
+          "path": "fig9-1.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/t_single__k5ucqktm__fig9-1.png"
+        }
+      ]
+    },
+    "unit_normal": {
+      "activeId": "6vuxmvob",
+      "images": [
+        {
+          "id": "6vuxmvob",
+          "name": "fig8-4.png",
+          "path": "fig8-4.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/unit_normal__6vuxmvob__fig8-4.png"
+        }
+      ]
+    },
+    "z_score": {
+      "activeId": "1nczwvsk",
+      "images": [
+        {
+          "id": "1nczwvsk",
+          "name": "fig5-2.png",
+          "path": "fig5-2.png",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/z_score__1nczwvsk__fig5-2.png"
+        }
+      ]
+    },
+    "z_test_sample": {
+      "activeId": "6lvbegh9",
+      "images": [
+        {
+          "id": "6lvbegh9",
+          "name": "Snipaste_2026-10-21_19-37-57.jpg",
+          "path": "Snipaste_2026-10-21_19-37-57.jpg",
+          "kind": "file",
+          "tone": "light",
+          "file": "images/z_test_sample__6lvbegh9__Snipaste_2026-10-21_19-37-57.jpg"
+        }
+      ]
+    }
+  }
+}

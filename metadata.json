@@ -1,0 +1,6 @@
+{
+  "name": "行为科学统计精要 · 公式源流与思维导图无线画布",
+  "description": "基于《行为科学统计精要》设计的分层公式源流图与无限画布知识图谱，通过 LaTeX 渲染与源流追踪解剖复杂公式构成，展现从描述统计到 t 检验与方差分析两大分支的内在逻辑推演。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
